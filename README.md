@@ -36,7 +36,7 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 ### 🛠️ Tech Stack & Tools
 
 **Core Platforms & Infrastructure**  
-![OpenEMS](https://img.shields.io/badge/OpenEMS-00A859?style=flat-square&logo=lightning&logoColor=white)
+[![OpenEMS](https://img.shields.io/badge/OpenEMS-00A859?style=flat-square&logo=lightning&logoColor=white)](https://openems.io/)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Docker Hub](https://img.shields.io/badge/Docker%20Hub-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
