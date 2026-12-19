@@ -63,7 +63,7 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 - Connecting with **engineers, researchers, founders, and investors** building resilient energy infrastructure
 
 ### 💡 Fun Fact
-> *"I believe the future grid won't just be powered by electrons—it'll be coordinated by open code, local intelligence, and engineers willing to turn unreliable grids into resilient, self-healing networks."*
+> *Better power = fewer ruined batches: Roughly 3 in 4 companies in [IEA](https://www.iea.org/files/9834e17e-68f6-4075-8555-d4b43de5328e/MultipleBenefitsofEnergyEfficiencyforBusiness.pdf) reporting say cleaner, tighter energy control cuts production defects—meaning smarter energy ops literally saves raw materials, not just kilowatts.*
 
 ---
 
