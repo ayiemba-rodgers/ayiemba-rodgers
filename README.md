@@ -25,9 +25,9 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 - Born, raised, and currently based in **Kenya** 🇰🇪
 
 ### 📜 Courses & Certifications
-- **[Software Engineering](https://www.coursera.org/my-learning?myLearningTab=IN_PROGRESS)**
-- **[Network Technician](https://www.netacad.com/dashboard)**
-- **[Industrial Internet of Things (IIoT) ](https://github.com/microsoft/iot-for-beginners)**
+- **[Software Engineering](https://www.coursera.org/learn/introduction-to-software-engineering))**
+- **[Network Technician](https://www.netacad.com/network-technician)**
+- **[Internet of Things (IoT)](https://github.com/microsoft/IoT-For-Beginners/tree/main/1-getting-started))**
 - **[Fullstack Development](https://github.com/scrimba/learn-fullstack-development)**
 - **[Building Management System](https://www.udemy.com/home/my-courses/learning/)**
 - **[Open Source Energy Management](https://openems.github.io/openems.io/)**
@@ -42,18 +42,18 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 [![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://app.notion.com/p/EnerOS-Knowledge-Base-43a81a5589b380f48727ddef111fe8bf)
 
 **Languages, Frameworks & Documentation**  
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![OSGi & Bndtools](https://img.shields.io/badge/OSGi%20%26%20Bndtools-00599C?style=flat-square&logo=apache&logoColor=white)
-![Antora](https://img.shields.io/badge/Antora-2B6CB0?style=flat-square&logo=asciidoctor&logoColor=white)
+[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://youtube.com/playlist?list=PLBlnK6fEyqRjicb0pe9mrbrXZ36V7WkyJ&si=S0KGNNIUDe5LC7yE)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.netacad.com/launch?id=da0847b7-e6fc-4597-bc31-38ddd6b07a2e&tab=curriculum&view=39c5d760-ad74-54d8-ab12-6d846a274db3)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://github.com/scrimba/learn-fullstack-development/tree/main/18.%20TypeScript)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://github.com/scrimba/learn-fullstack-development/tree/main/03.%20JavaScript%20Fundamentals)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://github.com/scrimba/learn-fullstack-development/tree/main/02.%20HTML%20and%20CSS%20Fundamentals/01.%20Intro%20to%20HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://github.com/scrimba/learn-fullstack-development/tree/main/02.%20HTML%20and%20CSS%20Fundamentals/02.%20Intro%20to%20CSS)
+[![OSGi & Bndtools](https://img.shields.io/badge/OSGi%20%26%20Bndtools-00599C?style=flat-square&logo=apache&logoColor=white)](https://bndtools.org/book/210-doc.html)
+[![Antora](https://img.shields.io/badge/Antora-2B6CB0?style=flat-square&logo=asciidoctor&logoColor=white)](https://docs.antora.org/antora/latest/)
 
 **IDEs**  
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Eclipse IDE](https://img.shields.io/badge/Eclipse%20IDE-2C2255?style=flat-square&logo=eclipseide&logoColor=white)
+[![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com/)
+[![Eclipse IDE](https://img.shields.io/badge/Eclipse%20IDE-2C2255?style=flat-square&logo=eclipseide&logoColor=white)](https://www.eclipse.org/downloads/)
 
 ---
 
