@@ -25,10 +25,12 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 - Born, raised, and currently based in **Kenya** 🇰🇪
 
 ### 📜 Courses & Certifications
-- **[Introduction to Software Engineering](https://www.coursera.org/learn/introduction-to-software-engineering)**
-- **[Network Technician & Programming](https://www.netacad.com/career-paths/network-technician)**
-- **[IoT for Beginners](https://github.com/microsoft/iot-for-beginners)**
-- **[Fullstack Web Development](https://github.com/scrimba/learn-fullstack-development)**
+- **[Software Engineering](https://www.coursera.org/learn/introduction-to-software-engineering)**
+- **[Network Technician]([https://www.netacad.com/career-paths/network-technician](https://www.netacad.com/dashboard))**
+- **[Industrial Internet of Things (IIoT) ](https://github.com/microsoft/iot-for-beginners)**
+- **[Fullstack Development](https://github.com/scrimba/learn-fullstack-development)**
+- **[Building Management System](https://www.udemy.com/home/my-courses/learning/)**
+- **[Open Source Energy Management](https://openems.github.io/openems.io/)**
 ---
 
 ### 🛠️ Tech Stack & Tools
