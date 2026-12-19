@@ -21,7 +21,7 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 ---
 
 ### 🎓 Education
-- **BSc. Electrical and Electronics Engineering** — *Strathmore University* (In Progress)
+- **[BSc. Electrical and Electronics Engineering](https://strathmore.edu/)**
 - Born, raised, and currently based in **Kenya** 🇰🇪
 
 ### 📜 Courses & Certifications
