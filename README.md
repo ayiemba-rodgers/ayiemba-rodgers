@@ -25,11 +25,10 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 - Born, raised, and currently based in **Kenya** 🇰🇪
 
 ### 📜 Courses & Certifications
-- **Introduction to Software Engineering** — IBM *(Coursera)*
-- **Network Technician & Programming** — Cisco Networking *(Cisco Academy)*
-- **IoT for Beginners** — Microsoft *(Microsoft/IoT-for-Beginners)*
-- **Fullstack Web Development** — Scrimba *(Scrimba/fullstack-web-development)*
-
+- **[Introduction to Software Engineering](https://www.coursera.org/learn/introduction-to-software-engineering)**
+- **[Network Technician & Programming](https://www.netacad.com/career-paths/network-technician)**
+- **[IoT for Beginners](https://github.com/microsoft/iot-for-beginners)**
+- **[Fullstack Web Development](https://github.com/scrimba/learn-fullstack-development)**
 ---
 
 ### 🛠️ Tech Stack & Tools
