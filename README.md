@@ -26,7 +26,7 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 
 ### 📜 Courses & Certifications
 - **[Software Engineering](https://www.coursera.org/learn/introduction-to-software-engineering)**
-- **[Network Technician](https://www.netacad.com/network-technician)**
+- **[Network Technician](https://www.netacad.com/career-paths/network-technician?courseLang=en-US)**
 - **[Internet of Things (IoT)](https://github.com/microsoft/IoT-For-Beginners/tree/main/1-getting-started)**
 - **[Fullstack Development](https://github.com/scrimba/learn-fullstack-development)**
 - **[Building Management System](https://www.udemy.com/home/my-courses/learning/)**
