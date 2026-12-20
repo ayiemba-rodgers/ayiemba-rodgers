@@ -15,7 +15,7 @@ Building open, modular energy infrastructure from Kenya for the world.
 
 <div align="center">
 
-<h1><a href="https://github.com/ayiemba-rodgers/EnerOS">⚡ EnerOS</a></h1>
+<h1><a href="https://github.com/ayiemba-rodgers/EnerOS">EnerOS</a></h1>
 
 </div>
 
