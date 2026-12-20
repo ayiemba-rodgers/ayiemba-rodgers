@@ -2,7 +2,7 @@
 
 # Hi there, I'm Rodgers! 👋
 
-**Ayiemba Rodgers** · Electrical & Electronics Engineering Student · 
+**Ayiemba Rodgers** · Entrepreneur | Systems Engineer | Energy Software Developer  · 
 Building open, modular energy infrastructure from Kenya for the world.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayiemba--rodgers-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayiemba-rodgers)
