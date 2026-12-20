@@ -2,8 +2,8 @@
 
 # Hi there, I'm Rodgers! 👋
 
-**Ayiemba Rodgers Reigns** · Electrical & Electronics Engineering Student @ Strathmore University  
-Building open, modular energy infrastructure from Kenya for the world. 🌍⚡
+**Ayiemba Rodgers** · Electrical & Electronics Engineering Student · 
+Building open, modular energy infrastructure from Kenya for the world.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayiemba--rodgers-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayiemba-rodgers)
 [![GitHub](https://img.shields.io/badge/GitHub-rodgers-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayiemba-rodgers)
@@ -13,10 +13,17 @@ Building open, modular energy infrastructure from Kenya for the world. 🌍⚡
 
 ---
 
-### ⚡ Currently Building: [EnerOS](https://github.com/ayiemba-rodgers/EnerOS)
-**The Energy Operating System** — a modular energy management platform designed to unify fragmented distributed energy resources (solar PV, battery storage, backup generators, smart meters, EV chargers, and flexible loads).
+<div align="center">
 
-Modern facilities face rising tariffs, unreliable grids, and vendor lock-in across disconnected portals. **EnerOS** standardizes device integration, runs critical control locally on-site even when the internet drops, buffers telemetry during outages, and delivers fleet-level visibility—so energy assets operate as one coordinated system instead of competing silos.
+<h1><a href="https://github.com/ayiemba-rodgers/EnerOS">⚡ EnerOS</a></h1>
+
+</div>
+
+Picture an orchestra where every musician reads different sheet music and nobody is conducting. Each instrument sounds fine alone, but the music is a mess. That is a modern facility's energy system today.
+
+Factories, malls, and mini-grids now combine solar panels, batteries, backup generators, smart meters, EV chargers and flexible machines. Each comes with its own vendor app, its own controls and its own vocabulary. Meanwhile, bills are rising, tariffs are getting more complex, and in Africa there is also load shedding, drought-related supply limits and expensive diesel backup.
+
+**EnerOS** is a modular energy operating system designed to unify facility energy management through **hardware abstraction**, **resource coordination**, and **local execution**—translating diverse devices into a standard language, orchestrating them safely as one team, and keeping critical real-time decisions running on-site even when the internet drops. 
 
 ---
 
@@ -27,9 +34,9 @@ Modern facilities face rising tariffs, unreliable grids, and vendor lock-in acro
 ### 📜 Courses & Certifications
 - **[Software Engineering](https://www.coursera.org/learn/introduction-to-software-engineering)**
 - **[Network Technician](https://www.netacad.com/career-paths/network-technician?courseLang=en-US)**
-- **[Internet of Things (IoT)](https://github.com/microsoft/IoT-For-Beginners/tree/main/1-getting-started)**
+- **[Internet of Things](https://github.com/microsoft/IoT-For-Beginners/tree/main/1-getting-started)**
 - **[Fullstack Development](https://github.com/scrimba/learn-fullstack-development)**
-- **[Building Management System](https://www.udemy.com/share/10dUuL3@3huJwqQi9GBQcHBxkoynnUjDwZG543NM66YqeUAMp3VCPS0apwTkcZ46pd-fDtH9Vw==/)**
+- **[Building Management Systems](https://www.udemy.com/share/10dUuL3@3huJwqQi9GBQcHBxkoynnUjDwZG543NM66YqeUAMp3VCPS0apwTkcZ46pd-fDtH9Vw==/)**
 - **[Open Source Energy Management](https://openems.github.io/openems.io/)**
 ---
 
