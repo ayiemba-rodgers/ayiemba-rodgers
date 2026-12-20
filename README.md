@@ -6,7 +6,7 @@
 Building open, modular energy infrastructure from Kenya for the world.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayiemba--rodgers-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayiemba-rodgers)
-[![GitHub](https://img.shields.io/badge/GitHub-rodgers-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayiemba-rodgers)
+[![GitHub](https://img.shields.io/badge/GitHub-ayiemba--rodgers-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayiemba-rodgers)
 [![Active Project](https://img.shields.io/badge/Project-EnerOS-2EA043?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://github.com/ayiemba-rodgers/EnerOS)
 
 </div>
