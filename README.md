@@ -54,12 +54,12 @@ The EnerOS repository contains:
 
 ## Selected Learning
 
-- [Software Engineering](https://www.coursera.org/learn/introduction-to-software-engineering)
-- [Cisco Network Technician](https://www.netacad.com/career-paths/network-technician)
+- [Software Engineering by IBM](https://www.coursera.org/learn/introduction-to-software-engineering)
+- [Cisco Network Fundamentals](https://www.netacad.com/career-paths/network-technician)
 - [Microsoft IoT for Beginners](https://github.com/microsoft/IoT-For-Beginners)
-- [Fullstack Development](https://github.com/scrimba/learn-fullstack-development)
-- [Building Management Systems](https://www.udemy.com/)
-- [OpenEMS](https://openems.io/) and open-source energy management
+- [Scrimba's Fullstack Development](https://github.com/scrimba/learn-fullstack-development)
+- [Building Management Systems](https://www.udemy.com/) — *(Optional)*
+- [Open-Source Energy Management](https://openems.io/)
 
 ---
 
