@@ -16,12 +16,14 @@ Building open, modular energy infrastructure from Kenya for the world.
 
 Commercial, industrial, and mini-grid sites combine solar, batteries, generators, meters, and flexible loads, each with its own vendor tools. EnerOS is the common layer between that equipment and the control applications that run on it.
 
-```mermaid
-flowchart TB
-    A["Field devices<br/>Solar, batteries, generators, meters"] <--> B["EnerOS Edge<br/>Local control on site"]
-    B <--> C["EnerOS Backend<br/>Multi-site data"]
-    C <--> D["EnerOS UI<br/>Monitoring and operation"]
-```
+<p>
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/eneros-architecture-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/eneros-architecture-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/eneros-architecture-dark.svg">
+  <img src="assets/eneros-architecture-light.svg" alt="EnerOS architecture. On site, EnerOS Edge connects and controls solar, battery, generator, meters and loads, and keeps running without internet. Over the internet it connects to EnerOS Backend, which feeds EnerOS UI." width="100%">
+</picture>
+</p>
 
 EnerOS is designed to:
 
