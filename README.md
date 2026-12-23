@@ -12,16 +12,27 @@ Building open, modular energy infrastructure from Kenya for the world.
 
 ## Featured Project: EnerOS
 
-Modern facilities combine solar, batteries, generators, meters, EV chargers, and flexible loads. Their systems are usually fragmented across vendor applications and protocols.
+**The Energy Operating System (EnerOS)** is a modular, local-first energy operating system built on [OpenEMS](https://openems.io/).
 
-**[EnerOS](https://github.com/ayiemba-rodgers/EnerOS)** is an engineering portfolio and system concept for a modular energy operating system that aims to:
+Commercial, industrial, and mini-grid sites combine solar, batteries, generators, meters, and flexible loads, each with its own vendor tools. EnerOS is the common layer between that equipment and the control applications that run on it.
 
-- Abstract heterogeneous energy hardware behind consistent interfaces
-- Coordinate distributed energy resources safely
-- Apply tariffs, operational constraints, and local control policies
-- Keep critical decisions running locally during internet outages
+```mermaid
+flowchart TB
+    A["Field devices<br/>Solar, batteries, generators, meters"] <--> B["EnerOS Edge<br/>Local control on site"]
+    B <--> C["EnerOS Backend<br/>Multi-site data"]
+    C <--> D["EnerOS UI<br/>Monitoring and operation"]
+```
 
-EnerOS documents the complete engineering lifecycle, including system architecture, requirements, API design, security, deployment, testing, operations, and recovery.
+EnerOS is designed to:
+
+- **Connect** equipment from different vendors through standard interfaces
+- **Coordinate** competing control requests into one safe setpoint
+- **Protect** hardware by enforcing limits before any command is written
+- **Keep running** locally when the internet connection is lost
+
+**Status:** MVP planning. The 15 planning documents are published, and software development has not started yet.
+
+**Start here:** [Problem Statement](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/problem-statement.md) · [Product Concept](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/product-concept.md) · [Requirements](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/software-requirements-specification.md) · [Architecture](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/system-architecture-document.md)
 
 ## Engineering Areas
 
@@ -29,56 +40,28 @@ EnerOS documents the complete engineering lifecycle, including system architectu
 - Hardware and protocol integration
 - Energy monitoring and control systems
 - Systems architecture and requirements traceability
-- Secure local-first software deployment
-- Open-source energy management tooling
-
-## Portfolio
-
-The EnerOS repository contains:
-
-- Product and problem definitions
-- Software requirements and traceability
-- System and detailed design documents
-- API and interface specifications
-- Hardware and protocol integration plans
-- Security, deployment, testing, backup, and operations plans
-
-**Repository:** [EnerOS](https://github.com/ayiemba-rodgers/EnerOS)
-
----
-
-## Education
-
-- [BSc. Electrical and Electronics Engineering](https://strathmore.edu/)
-- Based in Kenya
-
-## Selected Learning
-
-- [Software Engineering by IBM](https://www.coursera.org/learn/introduction-to-software-engineering)
-- [Cisco Network Fundamentals](https://www.netacad.com/career-paths/network-technician)
-- [Microsoft IoT for Beginners](https://github.com/microsoft/IoT-For-Beginners)
-- [Scrimba's Fullstack Development](https://github.com/scrimba/learn-fullstack-development)
-- [Building Management Systems](https://www.udemy.com/) — *(Optional)*
-- [Open-Source Energy Management](https://openems.io/)
-
----
+- Secure, local-first software deployment
 
 ## Tools
 
-**Engineering:** OpenEMS, Eclipse IDE, VS Code, Antora, Bndtools/OSGi
+| Area | Tools |
+|---|---|
+| **Energy and engineering** | OpenEMS, Bndtools/OSGi, Eclipse IDE, VS Code, Antora |
+| **Development** | Java, Python, TypeScript, JavaScript, HTML, CSS, Docker |
+| **Collaboration** | GitHub, Notion |
 
-**Development:** Java, Python, TypeScript, JavaScript, HTML, CSS, Docker
+## Education and Learning
 
-**Collaboration:** GitHub, Notion
+**BSc. Electrical and Electronics Engineering**, [Strathmore University](https://strathmore.edu/)
 
----
+**Selected learning:**
 
-## Open To
+- [Introduction to Software Engineering, IBM](https://www.coursera.org/learn/introduction-to-software-engineering)
+- [Network Technician Career Path, Cisco Networking Academy](https://www.netacad.com/career-paths/network-technician)
+- [IoT for Beginners, Microsoft](https://github.com/microsoft/IoT-For-Beginners)
+- [Full-stack Development, Scrimba](https://github.com/scrimba/learn-fullstack-development)
+- Building Management Systems, Udemy
 
-- Collaboration on EnerOS and open-source energy-management tools
-- Energy systems, IoT, and distributed energy resource discussions
-- Connections with engineers, researchers, founders, and investors
+## Let's Connect
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/ayiemba-rodgers) · [GitHub](https://github.com/ayiemba-rodgers)
+I'm open to collaborating on EnerOS and open-source energy management, and to talking with engineers, researchers, founders, and investors. The best place to reach me is [LinkedIn](https://www.linkedin.com/in/ayiemba-rodgers).
