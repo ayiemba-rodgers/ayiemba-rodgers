@@ -44,10 +44,12 @@ EnerOS is designed to:
 
 ## Tools
 
+The engineering and development tools follow the OpenEMS toolchain that EnerOS builds on.
+
 | Area | Tools |
 |---|---|
-| **Energy and engineering** | OpenEMS, Bndtools/OSGi, Eclipse IDE, VS Code, Antora |
-| **Development** | Java, Python, TypeScript, JavaScript, HTML, CSS, Docker |
+| **Energy and engineering** | OpenEMS, OSGi, Bndtools, Eclipse IDE, VS Code, Antora |
+| **Development** | Java, Gradle, JUnit, TypeScript, Angular, Ionic, Node.js, HTML, SCSS, Docker |
 | **Collaboration** | GitHub, Notion |
 
 ## Education and Learning
@@ -60,7 +62,6 @@ EnerOS is designed to:
 - [Network Technician Career Path, Cisco Networking Academy](https://www.netacad.com/career-paths/network-technician)
 - [IoT for Beginners, Microsoft](https://github.com/microsoft/IoT-For-Beginners)
 - [Full-stack Development, Scrimba](https://github.com/scrimba/learn-fullstack-development)
-- Building Management Systems, Udemy
 
 ## Let's Connect
 
