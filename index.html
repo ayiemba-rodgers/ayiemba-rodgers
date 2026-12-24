@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EnerOS Documentation</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f2923;
+      --muted: #5d685f;
+      --line: #d8dfda;
+      --paper: #f7f9f7;
+      --accent: #176b4b;
+    }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 42px;
+      line-height: 1.15;
+    }
+    h2 {
+      margin-top: 40px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 8px;
+      font-size: 24px;
+    }
+    .intro {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 18px;
+    }
+    ol {
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+      counter-reset: docs;
+    }
+    li {
+      counter-increment: docs;
+      display: grid;
+      grid-template-columns: 38px 1fr;
+      align-items: center;
+      min-height: 46px;
+      border-bottom: 1px solid var(--line);
+    }
+    li::before {
+      content: counter(docs, decimal-leading-zero);
+      color: var(--accent);
+      font-family: "Courier New", monospace;
+      font-size: 13px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+    a:hover {
+      color: #0e5037;
+    }
+    @media (max-width: 600px) {
+      main { padding: 40px 18px; }
+      h1 { font-size: 34px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>EnerOS Documentation</h1>
+    <p class="intro">EnerOS is a modular, local-first energy operating system built on OpenEMS. It connects field equipment to reusable control applications through Edge, Backend, and UI services.</p>
+
+    <h2>Reading &amp; Delivery Order</h2>
+    <ol>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/problem-statement.md">EnerOS Problem Statement</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/product-concept.md">EnerOS Product Concept</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/software-requirements-specification.md">EnerOS Software Requirements Specification</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/system-architecture-document.md">EnerOS System Architecture Document</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/detailed-design-document.md">EnerOS Detailed Design Document</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/test-and-acceptance-plan.md">EnerOS Test and Acceptance Plan</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/hardware-and-protocol-integration-plan.md">EnerOS Hardware and Protocol Integration Plan</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/data-and-telemetry-specification.md">EnerOS Data and Telemetry Specification</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/security-and-access-control-plan.md">EnerOS Security and Access Control Plan</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/api-and-interface-specification.md">EnerOS API and Interface Specification</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/deployment-and-commissioning-plan.md">EnerOS Deployment and Commissioning Plan</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/operations-and-maintenance-manual.md">EnerOS Operations and Maintenance Manual</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/backup-recovery-and-upgrade-plan.md">EnerOS Backup, Recovery, and Upgrade Plan</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/release-and-mvp-readiness-plan.md">EnerOS Release and MVP Readiness Plan</a></li>
+      <li><a href="https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/requirements-traceability-matrix.md">EnerOS Requirements Traceability Matrix</a></li>
+    </ol>
+
+    <h2>MVP Scope</h2>
+    <p>The MVP coordinates solar PV, battery storage, grid and load meters, and backup generators. It provides local-first control, offline telemetry buffering, centralized monitoring, basic energy-management modes, repeatable commissioning, and operating procedures.</p>
+
+    <h2>Documentation Status</h2>
+    <p>The 15 documents form the EnerOS MVP planning set. Exact hardware models, protocol mappings, numeric targets, and implementation technology choices remain open decisions until pilot implementation and testing.</p>
+  </main>
+</body>
+</html>
