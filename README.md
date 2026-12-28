@@ -34,7 +34,7 @@ EnerOS is designed to:
 
 **Status:** Release 1 in development. The first Edge and Backend modules are built, and pilot hardware is not yet selected.
 
-**Start here:** [Problem Statement](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/problem-statement.md) · [Product Concept](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/product-concept.md) · [Requirements](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/software-requirements-specification.md) · [Architecture](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/system-architecture-document.md)
+**Start here:** [Problem Statement](https://ayiemba-rodgers.github.io/EnerOS/problem-statement.html) · [Product Concept](https://ayiemba-rodgers.github.io/EnerOS/product-concept.html) · [Requirements](https://ayiemba-rodgers.github.io/EnerOS/software-requirements-specification.html) · [Architecture](https://ayiemba-rodgers.github.io/EnerOS/system-architecture-document.html) · [All documents](https://ayiemba-rodgers.github.io/EnerOS/)
 
 ## Engineering Areas
 
