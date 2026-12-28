@@ -32,7 +32,7 @@ EnerOS is designed to:
 - **Protect** hardware by enforcing limits before any command is written
 - **Keep running** locally when the internet connection is lost
 
-**Status:** MVP planning. The 15 planning documents are published, and software development has not started yet.
+**Status:** Release 1 in development. The first Edge and Backend modules are built, and pilot hardware is not yet selected.
 
 **Start here:** [Problem Statement](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/problem-statement.md) · [Product Concept](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/product-concept.md) · [Requirements](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/software-requirements-specification.md) · [Architecture](https://github.com/ayiemba-rodgers/EnerOS/blob/main/docs/system-architecture-document.md)
 
